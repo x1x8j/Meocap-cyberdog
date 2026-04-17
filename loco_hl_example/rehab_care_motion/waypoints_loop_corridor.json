@@ -1,0 +1,12 @@
+{
+  "waypoints": [
+    {"x": -6.8, "y": 0.0, "speed_scale": 0.90},
+    {"x": 5.2, "y": 0.0, "speed_scale": 0.95},
+    {"x": 5.2, "y": 2.35, "speed_scale": 0.78},
+    {"x": -6.2, "y": 2.35, "speed_scale": 0.78},
+    {"x": -6.2, "y": -2.15, "speed_scale": 0.75},
+    {"x": 5.2, "y": -2.15, "speed_scale": 0.75},
+    {"x": 5.2, "y": 0.0, "speed_scale": 0.88},
+    {"x": -6.8, "y": 0.0, "speed_scale": 0.88}
+  ]
+}
